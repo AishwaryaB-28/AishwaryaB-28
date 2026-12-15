@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Aishwarya B 👋
 
-<!--
-**AishwaryaB-28/AishwaryaB-28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer | Associate Software Engineer | AI/ML & Python Developer specializing in Generative AI (LLMs), Computer Vision (TensorFlow, OpenCV), and REST API integration.
 
-Here are some ideas to get you started:
+• 🔭 I’m currently working on LLM-powered applications, AI agents, and Computer Vision tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• 🌱 I’m currently learning Agentic AI (LangChain & LangGraph), RAG & AI deployment
+
+• 👯 I’m looking to collaborate on open-source Generative AI, Python and Computer Vision projects
+
+• 💬 Ask me about Python, Generative AI (LLMs), Computer Vision & REST APIs
+
+• 📫 How to reach me: work.aishwaryab@gmail.com
+
+
+---
+
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **AI Resume Reviewer** | Extracts text from PDF/TXT resumes and generates structured, role-tailored HR feedback using LLMs. | Python, Streamlit, PyPDF2, Groq API (`openai/gpt-oss-120b`) | [GitHub](https://github.com/AishwaryaB-28/AI-RESUME-REVIEWER)<br>[Live&nbsp;Demo](https://my-ai-resume-reviewer.streamlit.app/) |
+| **AI Image Classifier** | Real-time image classification web app identifying objects with top-3 confidence scores. | Python, Streamlit, TensorFlow (MobileNetV2), OpenCV, NumPy | [GitHub](https://github.com/AishwaryaB-28/AI-IMAGE-CLASSIFIER)<br>[Live&nbsp;Demo](https://my-ai-image-classifier.streamlit.app/) |
+

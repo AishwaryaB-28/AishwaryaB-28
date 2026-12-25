@@ -22,4 +22,4 @@ Software Engineer | Associate Software Engineer | AI/ML & Python Developer speci
 | :--- | :--- | :--- | :--- |
 | **AI Resume Reviewer** | Extracts text from PDF/TXT resumes and generates structured, role-tailored HR feedback using LLMs. | Python, Streamlit, PyPDF2, Groq API (`openai/gpt-oss-120b`) | [GitHub](https://github.com/AishwaryaB-28/AI-RESUME-REVIEWER)<br>[Live&nbsp;Demo](https://my-ai-resume-reviewer.streamlit.app/) |
 | **AI Image Classifier** | Real-time image classification web app identifying objects with top-3 confidence scores. | Python, Streamlit, TensorFlow (MobileNetV2), OpenCV, NumPy | [GitHub](https://github.com/AishwaryaB-28/AI-IMAGE-CLASSIFIER)<br>[Live&nbsp;Demo](https://my-ai-image-classifier.streamlit.app/) |
-
+| **AI CAREER COPILOT** | Full-stack AI resume analyzer built with Python, Flask, Groq API, and TiDB Cloud that identifies role-specific skill gaps, learning roadmaps, and interview questions. |   | [GitHub](https://github.com/AishwaryaB-28/AI-CAREER-COPILOT)<br>[Live&nbsp;Demo](https://ai-career-copilot-udva.onrender.com) |
